@@ -95,17 +95,17 @@ export default function Agenda(){
 
                             {/* DIAS SEMANA */}
                             <table className="table table-borderless text-center days-table">
-
-                                <tr>
-                                    <td className="day">Dom</td>
-                                    <td className="day">Seg</td>
-                                    <td className="day">Ter</td>
-                                    <td className="day">Qua</td>
-                                    <td className="day">Qui</td>
-                                    <td className="day">Sex</td>
-                                    <td className="day">Sab</td>
-                                </tr>
-
+                                <tbody>
+                                    <tr>
+                                        <td className="day">Dom</td>
+                                        <td className="day">Seg</td>
+                                        <td className="day">Ter</td>
+                                        <td className="day">Qua</td>
+                                        <td className="day">Qui</td>
+                                        <td className="day">Sex</td>
+                                        <td className="day">Sab</td>
+                                    </tr>
+                                </tbody>
                             </table>
 
                             {/* DIAS DO CALENDÁRIO */}
