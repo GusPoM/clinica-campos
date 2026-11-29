@@ -24,7 +24,7 @@ export default function Header(){
                       </div>
                       
                       <div className="btn-group me-2" role="group" aria-label="Navegação">
-                        <LinkButton href="/agenda" texto="Agenda" first/>
+                        <a className="p-2.5 text-nowrap text-light bg-green-el hover:bg-green-ed rounded-4 rounded-end-0" data-discover="true" href="/agenda">Agenda</a>
                         <LinkButton href="/cadastro" texto="Cadastro" last/>
                       </div>
 
