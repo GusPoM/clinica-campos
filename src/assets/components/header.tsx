@@ -7,7 +7,7 @@ export default function Header(){
           <div className="row">
               {/* Logomarca */}
               <div className="col-8 w-8/12 col-lg-4  flex justify-content-start align-items-center">
-                  <Link to="/" id="name"><h1 className="text-red-500">Clínica Campos</h1></Link>
+                  <a className="w-78" href="/"><img src="src/assets/img/tea.png" width="100%" /></a>
               </div>
 
               {/* Menu de acesso (navbar) */}
@@ -24,7 +24,8 @@ export default function Header(){
                       </div>
                       
                       <div className="btn-group me-2" role="group" aria-label="Navegação">
-                        <LinkButton href="/agenda" texto="Agenda" first/>
+                        <a className="p-2.5 text-nowrap text-light bg-green-el hover:bg-green-ed rounded-4 rounded-end-0" data-discover="true"
+                            href="/agenda">Agenda</a>
                         <LinkButton href="/cadastro" texto="Cadastro" last/>
                       </div>
 
