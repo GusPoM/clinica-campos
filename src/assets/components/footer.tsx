@@ -19,7 +19,7 @@ export default function Footer(){
                     <ul>
                         <li><a className="link" href="https://mail.google.com/mail/">E-mail LiviaCC@algomail.com</a></li>
                         <li><a className="link" href="https://web.whatsapp.com/">Whatsapp 15 99999 9999</a></li>
-                        <li><a className="link" href="https://br.linkedin.com/">linkedin Clinica.Campos</a></li>
+                        <li><a className="link" href="https://br.linkedin.com/">linkedin@Fields.Odonto</a></li>
                     </ul>
                 </div>
                 <div className="md:w-1/3 w-full">
