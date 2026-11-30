@@ -45,7 +45,7 @@ export default function Home(){
                         <div className="md:w-1/2 md:ms-3 w-full flex flex-col justify-center">
                             <div className="mb-3 p-3 text-center text-md-start">
                                 <h1>Cuidado que marca</h1>
-                                <p>A clínica Campos sempre estará disponível para o que você precisar com profissionais preocupados com você.</p>
+                                <p>A Fields Odontologia sempre estará disponível para o que você precisar com profissionais preocupados com você.</p>
                             </div>
                             <div className="bg-green-m p-3 rounded-5 w-100">
                                 <div className="row text-center">
@@ -98,7 +98,7 @@ export default function Home(){
                     </div>
                 </section>
                 
-                <TripleShow titulo="Clínica Campos" subTitulo="Rua Albertina Nascimento 220, em frente ao PROCON"/>
+                <TripleShow titulo="Fields Odontologia" subTitulo="Rua Albertina Nascimento 220, em frente ao PROCON"/>
             </main>
             
             <Footer />
