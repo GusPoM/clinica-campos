@@ -22,7 +22,7 @@ export default function Sobre(){
                     </div>
                 </section>
 
-                <TripleShow />
+                <TripleShow titulo="Quem Somos"/>
 
                 <section className="text-center flex flex-col justify-center items-center">
                     <h3>Onde Estamos</h3>
