@@ -24,7 +24,7 @@ export default function Login() {
                                 <div className="text-center mb-4">
                                     <h2 className="fw-bold">Bem-vindo</h2>
                                     <p className="text-faint-d mb-0 hidden md:block">Caso já tenha uma conta, acesse-a aqui</p>
-                                    <small className="text-faint-d">Caso não tenha uma conta, é necessário assistenca pra criá-la <a className="medium-link m-0" href="#">Aqui</a>.</small>
+                                    <small className="text-faint-d">Caso não tenha uma conta, é necessário <a className="medium-link m-0" href="#">Assistência</a> pra criá-la.</small>
                                 </div>
                                 {/* CPF */}
                                 <Input label='CPF' placeholder='000.000.000-00' minLenght={11} maxLenght={11} obrigatory />
