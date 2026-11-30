@@ -40,10 +40,6 @@ export default function Perfil(){
                                 <div className="w-full md:w-3/4 text-center">
                                     <h3 className="fw-bold mb-1">Maria Silva</h3>
 
-                                    <span className="badge bg-success mb-3">
-                                        Paciente Premium
-                                    </span>
-
                                     <div className="flex flex-col sm:flex-row">
                                         <div className="sm:w-1/2 mb-3">
                                             <label className="text-green-el font-semibold">E-mail</label>
