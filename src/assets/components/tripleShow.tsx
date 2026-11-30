@@ -41,7 +41,7 @@ export default function TripleShow({titulo, subTitulo}: itf){
                     </figure>
                 </div>
             </div>
-            {Subtitulo(subTitulo)}
+            {subTitulo != undefined ? Subtitulo(subTitulo) : null}
         </section>
     )
 }
