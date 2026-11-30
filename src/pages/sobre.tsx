@@ -16,7 +16,7 @@ export default function Sobre(){
                             <img src="src/assets/img/placeholder-livia.jpg" className="h-auto max-w-full dborder w-full" alt="" />
                         </div>
                         <div className="lg:w-1/2 w-full p-3 div-texto-lascado-que-odio">
-                            <h2><b>Clínica Campos</b></h2>
+                            <h2><b>Fields Odontologia</b></h2>
                             <p>O cuidado vai muito além de apenas estética, é a expressão da nossa confiança. Cuidar de si mesmo é mais do que tratar os seus dentes ou sua pele: é devolver conforto, bem-estar e segurança para viver cada momento.</p>
                         </div>
                     </div>
